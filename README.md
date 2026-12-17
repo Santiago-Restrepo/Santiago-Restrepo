@@ -1,44 +1,42 @@
-# Hey there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+# Hi, I'm Santiago 👋
 
+I'm a software engineer from Medellín, Colombia. I build products end to end, from the database to the interface,
+and most of them solve a problem I've seen up close: finding a place to rent, running payroll, or knowing where my
+money went.
 
-#### My name is Santiago, I'm a Software Engineer from Medellín, Colombia <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="60"> <img src="https://images.emojiterra.com/google/noto-emoji/v2.028/128px/1f1e8-1f1f4.png" width="40">
+## What I'm building
 
+- **[Ubi](https://www.ubi.lat)**: rental search in reverse. You say once what you're looking for in Medellín, and it
+  watches the portals and notifies you only when something fits. I build it with a small team.
+  *NestJS, Next.js, Python, PostgreSQL*
+- **[Kipu](https://github.com/Santiago-Restrepo/kipu)**: personal finance that stays on your computer. It turns the
+  emails your Colombian bank already sends into a ledger you can ask your AI assistant about.
+  *Python, SQLite, MCP* · open source
+- **Tipifica**: a Shopify app that tells stores selling through WhatsApp where each conversation came from. In
+  development. *TypeScript, React Router, Prisma*
 
+I also do custom Shopify work for Colombian stores.
 
-<h2>About me</h2>
+## Worth a look
 
-- 💻 I’m currently learning about Data Engineering
-- 🖌 I develop freelance projects
-- 👜 I work as a software engineer at <a href="https://www.linkedin.com/company/growth-acceleration-partners/">Growth Acceleration Partners</a>
+- **[Ditdah](https://github.com/Santiago-Restrepo/for-fun/tree/main/ditdah)**: a Morse code trainer built on a live
+  binary tree, in a single HTML file with no dependencies.
+- **[Automato](https://github.com/Santiago-Restrepo/automato)**: a workflow automation backend with a hexagonal
+  architecture. *NestJS, PostgreSQL, Redis*
+- **[AI WhatsApp Chatbot](https://github.com/Santiago-Restrepo/AI-Whatsapp-Chatbot)**: a college project that answers
+  citizens' questions from the Personería de Medellín's public FAQ, using Llama 3 and RAG. We compared 18
+  configurations with ROUGE, BLEU and BERTScore.
 
-<h3>I'm good at</h3>
+The archived repositories are where I started: college projects, first clients and first experiments. I keep them
+public because they're part of the story.
 
-<div align="center">
+## Outside of code
 
-| Frontend |
-| :-------:|
-| <img src="https://shields.io/badge/html-orange?logo=html5&style=for-the-badge"> <img src="https://shields.io/badge/css-blue?logo=css3&style=for-the-badge"> <img src="https://shields.io/badge/sass-white?logo=sass&style=for-the-badge"> <img src="https://shields.io/badge/pug-brown?logo=pug&logoColor=white&style=for-the-badge"> <img src="https://shields.io/badge/javaScript-black?logo=javaScript&style=for-the-badge"> <img src="https://shields.io/badge/webPack-gray?logo=webpack&style=for-the-badge"> <img src="https://shields.io/badge/git-white?logo=git&style=for-the-badge"> <img src="https://shields.io/badge/npm-red?logo=npm&style=for-the-badge"> <img src="https://shields.io/badge/react JS-black?logo=react&style=for-the-badge"> |
+I make music, and I built the website for [1601](https://1601.vercel.app), a music production studio in Medellín. I
+also play football with friends, which led me to write a computer vision tool to analyze our matches.
 
-| Backend   |
-| :-------: |
-| <img src="https://shields.io/badge/express-black?logo=express&style=for-the-badge"> <img src="https://shields.io/badge/mongoDB-darkgreen?logo=mongodb&style=for-the-badge"> <img src="https://shields.io/badge/contentful-white?logo=contentful&style=for-the-badge"> <img src="https://shields.io/badge/firebase-blue?logo=firebase&style=for-the-badge"> <img src="https://shields.io/badge/vercel-black?logo=vercel&style=for-the-badge">|
+## Say hi
 
-| extra |
-| :----: |
-|<img src="https://shields.io/badge/python-white?logo=python&style=for-the-badge"> <img src="https://shields.io/badge/linux-black?logo=linux&style=for-the-badge">||
-
-  
-</div>
-<h2>Contact</h2>
-
-
-#### Learn more about me in my social networks
-<!--
-#### Learn more about me at **[santiagorestrepo.com](https://twitter.com/algundiasanti)** or in my social networks
--->
-<br>
-<p>
-<a href="https://twitter.com/algundiasanti"> <img src="https://shields.io/badge/twitter-white?logo=twitter&style=for-the-badge" /> </a> 
-<a href="https://www.instagram.com/algundiasanti/"> <img src="https://shields.io/badge/instagram-gray?logo=instagram&style=for-the-badge" /> </a>
-<a href="https://www.linkedin.com/in/santiago-restrepo-a853971a0/"> <img src="https://shields.io/badge/linkedin-blue?logo=linkedin&style=for-the-badge" /> </a> 
-</p>
+[LinkedIn](https://www.linkedin.com/in/santiago-restrepo-a853971a0/) ·
+[Instagram](https://www.instagram.com/algundiasanti/) ·
+[X](https://twitter.com/algundiasanti)
