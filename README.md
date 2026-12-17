@@ -23,7 +23,7 @@ I also do custom Shopify work for Colombian stores.
   binary tree, in a single HTML file with no dependencies.
 - **[Automato](https://github.com/Santiago-Restrepo/automato)**: a workflow automation backend with a hexagonal
   architecture. *NestJS, PostgreSQL, Redis*
-- **[AI WhatsApp Chatbot](https://github.com/Santiago-Restrepo/AI-Whatsapp-Chatbot)**: a college project that answers
+- **[AI WhatsApp Chatbot](https://github.com/Santiago-Restrepo/AI-Whatsapp-Chatbot)**: a personal project that answers
   citizens' questions from the Personería de Medellín's public FAQ, using Llama 3 and RAG. We compared 18
   configurations with ROUGE, BLEU and BERTScore.
 
