@@ -27,9 +27,6 @@ I also do custom Shopify work for Colombian stores.
   citizens' questions from the Personería de Medellín's public FAQ, using Llama 3 and RAG. We compared 18
   configurations with ROUGE, BLEU and BERTScore.
 
-The archived repositories are where I started: college projects, first clients and first experiments. I keep them
-public because they're part of the story.
-
 ## Outside of code
 
 I make music, and I built the website for [1601](https://1601.vercel.app), a music production studio in Medellín. I
